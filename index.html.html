@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English on the Go</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #c2f0f7, #fff5c2);
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #ffb3ba, #ffdfba);
+            border-radius: 0 0 50px 50px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #555;
+        }
+
+        header img {
+            max-width: 400px;
+            margin-top: 20px;
+            border-radius: 15px;
+        }
+
+        nav {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        nav a {
+            color: #333;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff6ec4;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 0 auto 30px auto;
+            padding: 50px 20px;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 20px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        section h2 {
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+
+        section p {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        section img {
+            max-width: 350px;
+            margin: 20px 0;
+            border-radius: 15px;
+        }
+
+        .contact-btn, .offer-btn, .review-btn {
+            display: block;
+            width: max-content;
+            margin: 20px auto 0;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            color: #fff;
+            background: #4caf50;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.3s;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .contact-btn:hover, .offer-btn:hover, .review-btn:hover {
+            background: #45a049;
+            transform: scale(1.05);
+        }
+
+        table {
+            margin: 20px auto;
+            border-collapse: separate;
+            border-spacing: 0;
+            width: 80%;
+            background: rgba(255,255,255,0.8);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 15px 20px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #ffb3ba;
+            color: #333;
+        }
+
+        tr:nth-child(even) {
+            background-color: rgba(255, 255, 255, 0.6);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.05);
+            color: #333;
+        }
+
+        .review {
+            background: rgba(255, 255, 255, 0.7);
+            margin: 15px auto;
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 700px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            font-style: italic;
+        }
+
+        .review-form {
+            background: rgba(255, 255, 255, 0.7);
+            padding: 20px;
+            margin: 20px auto;
+            border-radius: 15px;
+            max-width: 700px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .review-form input, .review-form textarea {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+        }
+
+        .student-images {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .student-images img {
+            max-width: 300px;
+            border-radius: 15px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>English on the Go</h1>
+        <p>Языки легко и интересно — уроки для каждого</p>
+        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?fit=crop&w=800&q=80" alt="">
+    </header>
+
+    <nav>
+        <a href="#about">О себе</a>
+        <a href="#services">Услуги</a>
+        <a href="#offer">Оферта</a>
+        <a href="#students">Наши ученики</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+
+    <section id="about">
+        <h2>О себе</h2>
+        <p>Привет! Я Эмили, репетитор иностранных языков. Мои уроки веселые, интерактивные и дружелюбные, чтобы изучение языка приносило радость.</p>
+    </section>
+
+    <section id="services">
+        <h2>Услуги и цены</h2>
+        <table>
+            <tr><th>Услуга</th><th>Цена</th></tr>
+            <tr><td>Разговорные занятия</td><td>700 ₽/час</td></tr>
+            <tr><td>Деловой английский</td><td>900 ₽/час</td></tr>
+            <tr><td>Подготовка к экзаменам</td><td>1000 ₽/час</td></tr>
+            <tr><td>Английский для детей</td><td>600 ₽/час</td></tr>
+            <tr><td>Онлайн-уроки</td><td>700 ₽/час</td></tr>
+        </table>
+        <img src="https://images.unsplash.com/photo-1584697964401-8f3e1e3b1fa6?fit=crop&w=800&q=80" alt="">
+    </section>
+
+    <section id="students">
+        <h2>Наши ученики</h2>
+        <div class="student-images">
+            <img src="https://images.pexels.com/photos/10643520/pexels-photo-10643520.jpeg" alt="Подростки за учебой">
+            <img src="https://stockcake.com/i/students-studying-together_97501_4150.jpg" alt="Подростки учат английский">
+            <img src="https://stockcake.com/i/students-studying-together_1289316_335903.jpg" alt="Дети занимаются онлайн">
+        </div>
+    </section>
+
+    <section id="offer">
+        <h2>Оферта</h2>
+        <p>Первый пробный урок по специальной цене! Нажмите кнопку ниже, чтобы воспользоваться предложением.</p>
+        <a href="mailto:emily@example.com?subject=Пробный%20урок" class="offer-btn">Воспользоваться офертой</a>
+    </section>
+
+    <section id="reviews">
+        <h2>Отзывы</h2>
+        <div class="review">"Очень интересные уроки! Дети с удовольствием изучают английский." — Анна, мама</div>
+        <div class="review">"Приятная атмосфера и понятные объяснения. Рекомендую всем." — Сергей, студент</div>
+        <div class="review">"Уроки помогают быстро прогрессировать, спасибо Эмили!" — Мария, взрослый ученик</div>
+        <div class="review-form">
+            <h3>Оставить отзыв</h3>
+            <input type="text" placeholder="Ваше имя">
+            <textarea rows="4" placeholder="Ваш отзыв"></textarea>
+            <button class="review-btn">Отправить</button>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Контакты</h2>
+        <p>Свяжитесь со мной, чтобы начать обучение в дружелюбной и комфортной атмосфере.</p>
+        <a href="mailto:emily@example.com" class="contact-btn">Написать мне</a>
+    </section>
+
+    <footer>
+        &copy; 2025 English on the Go. Все права защищены.
+    </footer>
+</body>
+</html>
